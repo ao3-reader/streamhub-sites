@@ -1,0 +1,9 @@
+{
+  "sites": [
+    { "name": "Plex",             "app": "com.plexapp.android",               "url": "https://watch.plex.tv",              "color": "#E5A00D" },
+    { "name": "YouTube",          "app": "com.google.android.youtube.tv",     "url": "https://www.youtube.com",            "color": "#C4302B" },
+    { "name": "Internet Archive", "url": "https://archive.org/details/feature_films", "color": "#2A2E37" },
+    { "name": "Netflix",          "app": "com.netflix.ninja",                 "color": "#B20710" },
+    { "name": "Prime Video",      "app": "com.amazon.amazonvideo.livingroom", "color": "#146EB4" }
+  ]
+}
