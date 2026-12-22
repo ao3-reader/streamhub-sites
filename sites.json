@@ -1,6 +1,6 @@
 {
   "sites": [
-    { "name": "Plex",             "app": "https://cinejoy.pk/",               "url": "https://watch.plex.tv",              "color": "#E5A00D" },
+    { "name": "Plex",             "app": "https://cinejoy.pk/",               "url": "https://cinejoy.pk/",              "color": "#E5A00D" },
     { "name": "YouTube",          "app": "com.google.android.youtube.tv",     "url": "https://www.youtube.com",            "color": "#C4302B" },
     { "name": "Internet Archive", "url": "https://archive.org/details/feature_films", "color": "#2A2E37" },
     { "name": "Netflix",          "app": "https://cinejoy.pk/",                 "color": "#B20710" },
